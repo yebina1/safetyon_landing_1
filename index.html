@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>안전온 — 재난 대응 체험 플랫폼 케이스스터디</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <a class="brand" href="#top"><span>S</span>안전온</a>
+  </header>
+
+  <!-- NAV TOGGLE -->
+  <button class="nav-toggle" id="navToggle" aria-label="메뉴">
+    <span></span><span></span><span></span>
+  </button>
+
+  <!-- FULLSCREEN NAV OVERLAY -->
+  <nav class="nav" id="nav">
+    <ul class="nav-list">
+      <li class="nav-item">
+        <a class="nav-main" href="#overview">OVERVIEW</a>
+        <ul class="nav-sub">
+          <li><a href="#overview">프로젝트 개요</a></li>
+          <li><a href="#problem">배경 및 문제</a></li>
+        </ul>
+      </li>
+      <li class="nav-item">
+        <a class="nav-main" href="#research">RESEARCH</a>
+        <ul class="nav-sub">
+          <li><a href="#research">설문조사</a></li>
+          <li><a href="#planning">린캔버스</a></li>
+          <li><a href="#planning">퍼소나</a></li>
+          <li><a href="#hmw">시장조사 · HMW</a></li>
+          <li><a href="#insight">핵심 인사이트</a></li>
+        </ul>
+      </li>
+      <li class="nav-item">
+        <a class="nav-main" href="#ia">DESIGN</a>
+        <ul class="nav-sub">
+          <li><a href="#ia">정보구조도 (IA)</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+
+  <main id="top">
+
+    <!-- ======================================================
+         01 · HERO
+    ====================================================== -->
+    <section class="hero">
+      <span class="hero-bg-word" aria-hidden="true">SAFETY</span>
+      <div class="hero-top reveal">
+        <p class="hero-eyebrow">DISASTER RESPONSE PLATFORM &nbsp;·&nbsp; UX CASE STUDY</p>
+        <h1>안전온<br>재난 대응 체험 플랫폼</h1>
+        <p class="hero-sub">스토리형 시뮬레이션과 AR을 결합한 일상 밀착형 재난 대응 체험 플랫폼</p>
+      </div>
+      <div class="hero-bottom reveal">
+        <a class="btn-primary" href="#overview">케이스스터디 보기</a>
+        <a class="btn-ghost-dark" href="#ia">정보구조도 →</a>
+      </div>
+    </section>
+
+
+    <!-- ======================================================
+         02 · OVERVIEW
+    ====================================================== -->
+    <section class="section overview-section" id="overview">
+      <div class="sec-label">
+        <span class="sec-num">01</span>
+        <span class="sec-tag">OVERVIEW</span>
+      </div>
+      <div class="overview-layout">
+        <div class="overview-text reveal">
+          <h2>프로젝트 개요</h2>
+          <p class="body-lg">기존 재난 앱의 한계인 '낮은 이용률'과 '실전 대처 능력 부족'을 해결하기 위해, 게임화 요소와 실감형 기술을 도입하여 방재 교육의 패러다임을 전환하고자 합니다. 스토리형 시뮬레이션과 AR(증강현실)을 결합해 사용자가 일상에서 자연스럽게 재난 대응 능력을 키울 수 있는 플랫폼을 기획했습니다.</p>
+        </div>
+        <div class="overview-cards">
+          <div class="ov-card reveal">
+            <dt>프로젝트명</dt>
+            <dd>안전온 - 재난 대응 플랫폼</dd>
+          </div>
+          <div class="ov-card reveal">
+            <dt>유형</dt>
+            <dd>개인 프로젝트</dd>
+          </div>
+          <div class="ov-card reveal">
+            <dt>기간</dt>
+            <dd>2025.03.31 ~</dd>
+          </div>
+          <div class="ov-card reveal">
+            <dt>핵심 기술</dt>
+            <dd>AR 증강현실<br>스토리 시뮬레이션<br>게임화(Gamification)<br>GPS 기반 알림</dd>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         03 · PROBLEM / BACKGROUND (DARK)
+    ====================================================== -->
+    <section class="section section-dark" id="problem">
+      <div class="sec-label dark">
+        <span class="sec-num">02</span>
+        <span class="sec-tag">BACKGROUND</span>
+      </div>
+      <h2 class="dark-heading reveal">실제 재난이 닥쳤을 때,<br>우리는 정말 올바르게 대처할 수 있을까요?</h2>
+      <p class="dark-sub reveal">재난의 위험성은 모두가 인지하고 있지만, 정작 현실의 대책은 '평소엔 쓸 일 없는 지루한 앱'과 '막막한 텍스트 가이드'에 머물러 있습니다.</p>
+      <div class="problem-grid">
+        <article class="prob-card reveal">
+          <span class="prob-num">01</span>
+          <h3>낮은 앱 이용률</h3>
+          <p>서울시 안전앱 이용률 1% — 재난 앱은 "평소엔 안 쓰는 지루한 앱"이라는 인식이 고착되어 있습니다.</p>
+          <div class="prob-arrow">→ 일상에서 활용 가능한 기능 필요</div>
+        </article>
+        <article class="prob-card reveal">
+          <span class="prob-num">02</span>
+          <h3>실전 대처 능력 부족</h3>
+          <p>텍스트 기반 가이드는 실제 상황에서 활용이 어렵습니다. VR 훈련은 정확도 45%↑, 속도 30%↑로 체험 교육의 효과가 입증되었습니다.</p>
+          <div class="prob-arrow">→ 체험형 시뮬레이션 도입</div>
+        </article>
+        <article class="prob-card reveal">
+          <span class="prob-num">03</span>
+          <h3>평소 사용 동기 없음</h3>
+          <p>재난 앱 활성화 핵심 요인은 신속성과 신뢰도이지만, 그 전에 앱을 설치하고 익혀둘 동기 자체가 없습니다.</p>
+          <div class="prob-arrow">→ 게임화로 일상적 참여 유도</div>
+        </article>
+      </div>
+      <div class="mvp-banner reveal">
+        <strong>핵심 과제</strong>
+        <span>재난 교육을 <b>일상적 놀이</b>로 전환하여 <b>실전 대처 능력</b>으로 이어지게 만들기</span>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         04 · RESEARCH
+    ====================================================== -->
+    <section class="section research-section" id="research">
+      <div class="sec-label">
+        <span class="sec-num">03</span>
+        <span class="sec-tag">RESEARCH</span>
+      </div>
+
+      <h2 class="reveal">설문조사</h2>
+      <p class="survey-meta reveal">총 18명 참여</p>
+
+      <div class="survey-row">
+        <article class="survey-card reveal">
+          <p class="q-num">Q1</p>
+          <p class="q-text">재난 대응 앱을 사용하지 않는 이유는?</p>
+          <div class="tag-group">
+            <span class="stag">재난 상황에서만 필요 56.3%</span>
+            <span class="stag">사용법을 모름</span>
+            <span class="stag">필요성 못 느낌</span>
+          </div>
+          <p class="q-note">절반 이상이 "재난 때만 쓰는 앱"으로 인식</p>
+        </article>
+
+        <article class="survey-card reveal">
+          <p class="q-num">Q2</p>
+          <p class="q-text">재난 상황에서 가장 불안한 요소는?</p>
+          <div class="chart-area">
+            <div class="cjs-donut-wrap">
+              <canvas id="chartQ2"></canvas>
+            </div>
+            <div class="donut-legend">
+              <div class="legend-row"><i style="background:#1A56DB"></i>행동 모름 <b>38.9%</b></div>
+              <div class="legend-row"><i style="background:#4B7FF5"></i>상황 파악 어려움 <b>22.2%</b></div>
+              <div class="legend-row"><i style="background:#BDD0FB"></i>연락 안 됨 <b>22.2%</b></div>
+              <div class="legend-row"><i style="background:#ccc"></i>기타 <b>16.7%</b></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="survey-card reveal">
+          <p class="q-num">Q3</p>
+          <p class="q-text">앱 사용 시 가장 중요한 것은?</p>
+          <div class="chart-area chart-area--bar">
+            <canvas id="chartQ3"></canvas>
+          </div>
+        </article>
+      </div>
+
+    </section>
+
+    <!-- ======================================================
+         05 · PLANNING (LEAN CANVAS + PERSONA)
+    ====================================================== -->
+    <section class="section planning-section" id="planning">
+      <div class="sec-label">
+        <span class="sec-num">04</span>
+        <span class="sec-tag">PLANNING</span>
+      </div>
+
+      <!-- 린캔버스 -->
+      <h2 class="reveal">린캔버스</h2>
+      <div class="lean-grid">
+        <article class="lc lc-blue reveal">
+          <span class="lc-n">01</span>
+          <h4>Problem</h4>
+          <ul>
+            <li>재난 앱 이용률 1%의 낮은 참여도</li>
+            <li>텍스트 가이드 기반의 낮은 실전 효과</li>
+            <li>평소 사용 동기 부재</li>
+            <li>재난 상황에서 행동 방법 미숙지</li>
+          </ul>
+        </article>
+        <article class="lc lc-mid reveal">
+          <span class="lc-n">02</span>
+          <h4>Solution</h4>
+          <ul>
+            <li>스토리형 시뮬레이션 훈련</li>
+            <li>AR 기반 실공간 체험 미션</li>
+            <li>게임화로 일상적 참여 유도</li>
+            <li>GPS 기반 재난 알림 + 음성 대응 안내</li>
+          </ul>
+        </article>
+        <article class="lc lc-light reveal">
+          <span class="lc-n">03</span>
+          <h4>Unique Value</h4>
+          <ul>
+            <li>내 공간에서 하는 실감형 재난 훈련</li>
+            <li>재난 교육을 일상적 놀이로 전환</li>
+            <li>몸이 기억하는 대처 능력 습득</li>
+          </ul>
+        </article>
+        <article class="lc lc-green reveal">
+          <span class="lc-n">04</span>
+          <h4>Users</h4>
+          <ul>
+            <li>20대 여성, 재난 대응 미숙지 (1순위)</li>
+            <li>30대 반려동물 보호자 (2순위)</li>
+            <li>재난 앱을 사용하지 않는 사용자</li>
+          </ul>
+        </article>
+        <article class="lc lc-orange reveal">
+          <span class="lc-n">05</span>
+          <h4>Key Metric</h4>
+          <ul>
+            <li>시뮬레이션 훈련 완료율</li>
+            <li>앱 일상 사용 빈도</li>
+            <li>대응 능력 향상 점수</li>
+          </ul>
+        </article>
+        <article class="lc lc-red reveal">
+          <span class="lc-n">06</span>
+          <h4>Hypothesis</h4>
+          <ul>
+            <li>AR 체험 → 실전 대처 능력 향상</li>
+            <li>게임화 → 일상적 앱 사용 습관 형성</li>
+            <li>내 공간 훈련 → 실제 상황 대응력 강화</li>
+          </ul>
+        </article>
+        <article class="lc lc-red2 reveal">
+          <span class="lc-n">07</span>
+          <h4>MVP</h4>
+          <ul>
+            <li>스토리 시뮬레이션</li>
+            <li>AR 체험 미션</li>
+            <li>마이페이지 대응 분석</li>
+          </ul>
+        </article>
+        <article class="lc lc-gray reveal">
+          <span class="lc-n">08</span>
+          <h4>Outcome</h4>
+          <ul>
+            <li>재난 대처 능력 향상</li>
+            <li>앱 일상 이용률 증가</li>
+            <li>재난 대응 불안감 감소</li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- 퍼소나 -->
+      <div class="persona-head reveal">
+        <h2>퍼소나</h2>
+      </div>
+      <div class="persona-grid">
+        <article class="persona-card reveal">
+          <div class="persona-label-wrap">
+            <span class="p-rank">1순위</span>
+          </div>
+          <div class="persona-info">
+            <h3>이서연 <em>20대 / 여자</em></h3>
+            <dl class="p-dl">
+              <dt>직업</dt><dd>취업준비생</dd>
+              <dt>거주</dt><dd>경기도</dd>
+            </dl>
+            <div class="p-block">
+              <h5>한줄 소개</h5>
+              <p>재난 상황에서 어떻게 행동해야 하는지 몰라 불안을 느끼지만 기존 재난 대응 앱은 평소에 활용할 기능이 부족해 사용하지 않는 사용자</p>
+            </div>
+            <div class="p-block">
+              <h5>행동 특징</h5>
+              <p>재난 정보를 재난 문자·뉴스·SNS로 확인 / 재난 대응 앱을 설치했지만 사용하지 않음 / 재난 상황이 아닐 때는 관련 정보를 찾아보지 않음</p>
+            </div>
+            <div class="p-block">
+              <h5>니즈</h5>
+              <p>재난 상황에서 어떻게 행동해야 하는지 직관적으로 이해하고 싶음 / 실제 상황을 미리 경험해보고 대비하고 싶음 / 짧은 시간 안에 상황을 확인하고 판단할 수 있는 방식 선호</p>
+            </div>
+            <div class="p-block pain">
+              <h5>문제점</h5>
+              <p>재난 상황에서 어떻게 행동해야 하는지 알지 못해 불안을 느낌 / 재난 앱은 "필요할 때만 쓰는 것"이라고 인식 / 평소 사용할 이유가 없어 앱을 설치하거나 사용하지 않음</p>
+            </div>
+            <div class="p-block goal">
+              <h5>목표</h5>
+              <p>실제 상황에서 당황하지 않고 빠르게 판단하고 싶다 / 재난 상황을 미리 경험해보고 대비하고 싶다 / 필요할 때 바로 사용할 수 있도록 익숙해지고 싶다</p>
+            </div>
+          </div>
+        </article>
+        <article class="persona-card reveal">
+          <div class="persona-label-wrap">
+            <span class="p-rank rank2">2순위</span>
+          </div>
+          <div class="persona-info">
+            <h3>박지은 <em>32세 / 여자 / 반려동물 보호자</em></h3>
+            <dl class="p-dl">
+              <dt>직업</dt><dd>취업준비생</dd>
+              <dt>거주</dt><dd>경기도</dd>
+            </dl>
+            <div class="p-block">
+              <h5>한줄 소개</h5>
+              <p>재난 상황에서 어떻게 행동해야 할지 몰라 불안을 느끼며, 특히 반려동물과 함께 대피할 수 있는 상황을 미리 알고 싶어하는 사용자</p>
+            </div>
+            <div class="p-block">
+              <h5>행동 특징</h5>
+              <p>재난 정보를 문자·뉴스·SNS·주변 사람을 통해 확인 / 재난 대비 필요성은 느끼지만 구체적으로 준비하지 못함 / 관련 앱의 존재를 모르거나 사용하지 않음</p>
+            </div>
+            <div class="p-block">
+              <h5>니즈</h5>
+              <p>재난 상황에서 어떻게 행동해야 하는지 알고 싶음 / 반려동물과 함께하는 상황을 미리 경험해보고 싶음 / 대피소 반려동물 가능 여부 / 반려동물 보호자로서 행동여부</p>
+            </div>
+            <div class="p-block pain">
+              <h5>문제점</h5>
+              <p>재난 상황에서 행동 방법을 몰라 막막함 / 재난 대응 앱 자체를 몰라 활용하지 못함 / 반려동물 관련 정보 부족으로 불안함</p>
+            </div>
+            <div class="p-block goal">
+              <h5>목표</h5>
+              <p>재난 상황에서도 침착하게 대응하고 싶다 / 반려동물과 함께 안전하게 대피하고 싶다 / 실제 상황 전에 미리 대비하고 싶다</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         06 · HMW
+    ====================================================== -->
+    <section class="section hmw-section" id="hmw">
+      <div class="sec-label">
+        <span class="sec-num">05</span>
+        <span class="sec-tag">HMW</span>
+      </div>
+      <div class="comp-head reveal">
+        <h2>시장 조사</h2>
+        <p class="body-sm">다음 시장 조사를 바탕으로 HMW 질문을 도출했습니다.</p>
+      </div>
+      <div class="comp-grid" style="margin-bottom: 72px;">
+        <article class="comp-card comp-y reveal">
+          <div class="comp-name">이용률 1%</div>
+          <ul>
+            <li>서울시 안전앱 이용률 1% 기록</li>
+            <li>"평소엔 안 쓰는 지루한 앱"이라는 인식 고착</li>
+            <li>재난 앱의 일상 활용 전략 필요성 확인</li>
+          </ul>
+          <div class="ref-footer">
+            <div class="comp-tag">사용 행태 분석</div>
+            <a class="ref-link" href="https://www.nocutnews.co.kr/news/5868252" target="_blank" rel="noreferrer">기사 보기 →</a>
+          </div>
+        </article>
+        <article class="comp-card comp-p reveal">
+          <div class="comp-name">활성화 요인</div>
+          <ul>
+            <li>국내 연구: 재난앱 활성화 핵심 요인은 신속성과 신뢰도</li>
+            <li>빠른 정보 확인(88.9%)이 최우선 요구사항</li>
+            <li>오프라인 사용 가능성(61.1%)도 중요 요소</li>
+          </ul>
+          <div class="ref-footer">
+            <div class="comp-tag">사용자 요구 분석</div>
+            <a class="ref-link" href="https://koreascience.kr/article/JAKO201436438765162.page" target="_blank" rel="noreferrer">논문 보기 →</a>
+          </div>
+        </article>
+        <article class="comp-card comp-b reveal">
+          <div class="comp-name">체험 훈련 효과</div>
+          <ul>
+            <li>VR 훈련 효과: 정확도 45%↑, 속도 30%↑</li>
+            <li>실전 대비 체험 교육의 효과 입증</li>
+            <li>AR/VR 기반 훈련의 교육적 가치 확인</li>
+          </ul>
+          <div class="ref-footer">
+            <div class="comp-tag">체험 교육 효과</div>
+            <a class="ref-link" href="https://m.blog.naver.com/mopaspr/221660164974" target="_blank" rel="noreferrer">자료 보기 →</a>
+          </div>
+        </article>
+      </div>
+
+      <h2 class="reveal">How Might We</h2>
+      <p class="body-sm reveal">시장 조사를 바탕으로 도출한 3가지 HMW 질문입니다.</p>
+      <div class="hmw-grid">
+        <article class="hmw-card reveal">
+          <span class="hmw-num">HMW 01</span>
+          <p>어떻게 하면 재난 교육을 일상적인 놀이로 바꾸어 스스로 앱을 설치하게 만들까?</p>
+        </article>
+        <article class="hmw-card reveal">
+          <span class="hmw-num">HMW 02</span>
+          <p>어떻게 하면 스토리와 AR을 활용해 실제 상황에서 몸이 기억하는 대처를 하게 만들까?</p>
+        </article>
+        <article class="hmw-card reveal">
+          <span class="hmw-num">HMW 03</span>
+          <p>어떻게 하면 사용자의 실제 생활 공간을 활용해 가장 현실적인 훈련을 제공할까?</p>
+        </article>
+      </div>
+      <div class="hmw-answer reveal">
+        <span class="hmw-arrow">→ 최종 HMW</span>
+        <p>어떻게 하면 재난 교육을 스토리와 AR 기반의 '일상적 놀이'로 바꾸어, 실제 내 공간에서 몸이 기억하는 대처 능력으로 이어지게 만들 수 있을까?</p>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         07 · INSIGHT (DARK)
+    ====================================================== -->
+    <section class="section section-dark insight-section" id="insight">
+      <div class="sec-label dark">
+        <span class="sec-num">06</span>
+        <span class="sec-tag">INSIGHT</span>
+      </div>
+      <h2 class="dark-heading reveal">핵심 인사이트</h2>
+      <div class="insight-row">
+        <article class="insight-card reveal">
+          <span class="i-num">01</span>
+          <div>
+            <h3>스토리형 시뮬레이션 + AR 체험</h3>
+            <p>재난 교육은 스토리형 시뮬레이션 + AR 체험으로 전환되면 몰입감과 반복 훈련 효과가 크다. VR 훈련 효과: 정확도 45%↑, 속도 30%↑로 실전 대비 효과 입증.</p>
+          </div>
+        </article>
+        <article class="insight-card reveal">
+          <span class="i-num">02</span>
+          <div>
+            <h3>실제 생활 공간 활용</h3>
+            <p>사용자의 실제 생활 공간을 활용하면 가장 현실적인 훈련이 가능하며, 실제 대처 능력으로 이어진다. 내 집, 내 동네에서의 훈련이 가장 효과적.</p>
+          </div>
+        </article>
+        <article class="insight-card reveal">
+          <span class="i-num">03</span>
+          <div>
+            <h3>게임화로 일상 참여 유도</h3>
+            <p>게임화로 재난 교육을 일상적 놀이로 바꾸면 지속적인 앱 사용이 가능해진다. 이용률 1%의 현실을 극복하기 위한 핵심 전략.</p>
+          </div>
+        </article>
+      </div>
+      <div class="insight-mvp reveal">
+        <span>→ 기획 방향</span>
+        <strong>스토리 + AR + 게임화를 결합하여 일상 속에서 몸이 기억하는 재난 대처 능력을 키우는 플랫폼을 설계한다.</strong>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         08 · IA (DESIGN)
+    ====================================================== -->
+    <section class="section ia-section" id="ia">
+      <div class="sec-label">
+        <span class="sec-num">01</span>
+        <span class="sec-tag">DESIGN · IA</span>
+      </div>
+      <h2 class="reveal">정보구조도 (IA)</h2>
+      <p class="body-sm reveal">하단 바를 기준으로 홈·훈련·지도·마이페이지 4개 탭으로 구성했습니다.</p>
+      <div class="ia-board reveal">
+        <div class="ia-col">
+          <strong>홈</strong>
+          <span>오늘의 추천 훈련</span>
+          <span>우리집 안전 점검</span>
+          <span class="ia-sub">빠른시작 (랜덤)</span>
+          <em>자연재난</em>
+          <em>사회재난</em>
+          <em>응급</em>
+          <span>AR 실제 대응</span>
+          <em>신고 및 대응 안내</em>
+        </div>
+        <div class="ia-col">
+          <strong>훈련</strong>
+          <span>시뮬레이션</span>
+          <span class="ia-sub">AR 체험/미션</span>
+          <em>환경 인식</em>
+          <em>미션 수행</em>
+          <em>도움말</em>
+          <span class="ia-sub">AR 실제 대응</span>
+          <em>AR 화면</em>
+        </div>
+        <div class="ia-col">
+          <strong>지도</strong>
+          <span>대피소 지도</span>
+          <span>주변 안전시설</span>
+          <span>반려동물 가능 시설</span>
+        </div>
+        <div class="ia-col">
+          <strong>마이페이지</strong>
+          <span class="ia-sub">정보</span>
+          <em>프로필</em>
+          <em>대응 상태</em>
+          <span>응급 상황 프로필</span>
+          <span class="ia-sub">안전 점검 기록</span>
+          <em>최근 점검</em>
+          <em>점검 결과</em>
+          <em>다시 점검하기</em>
+          <span class="ia-sub">대응 분석</span>
+          <em>판단속도</em>
+          <em>응급대응</em>
+          <em>상황인지</em>
+          <span>개선 가이드</span>
+          <span class="ia-sub">활동 기록</span>
+          <em>최근 훈련</em>
+          <em>완료 훈련 횟수</em>
+          <span>알림 설정</span>
+          <em>GPS 기반 재난 알림</em>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         PLANNING CUBE
+    ====================================================== -->
+    <section class="cube-section" id="cube">
+      <div class="cube-copy reveal">
+        <p class="eyebrow">CASE STUDY CUBE</p>
+        <h2>기획 과정을 돌려보는<br>큐브 아카이브</h2>
+        <p>리서치와 디자인 단계들을 큐브의 각 면으로 정리했습니다.<br>버튼을 누르면 해당 단계의 설명이 바뀝니다.</p>
+        <div class="cube-tabs">
+          <button class="cube-tab active" type="button" data-face="0">배경</button>
+          <button class="cube-tab" type="button" data-face="1">리서치</button>
+          <button class="cube-tab" type="button" data-face="2">퍼소나</button>
+          <button class="cube-tab" type="button" data-face="3">HMW</button>
+          <button class="cube-tab" type="button" data-face="4">인사이트</button>
+          <button class="cube-tab" type="button" data-face="5">IA</button>
+        </div>
+        <p class="cube-caption">배경: 재난 앱 이용률 1%의 현실과 실전 대처 능력 부족 문제를 정의했습니다.</p>
+      </div>
+      <div class="cube-stage reveal">
+        <div class="cube">
+          <div class="face front">Background</div>
+          <div class="face back">Research</div>
+          <div class="face right">Persona</div>
+          <div class="face left">HMW</div>
+          <div class="face top">Insight</div>
+          <div class="face bottom">IA</div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <strong>안전온 — 재난 대응 체험 플랫폼</strong>
+      <p>Research · Lean Canvas · Persona · HMW · IA · Insight</p>
+      <p class="footer-sub">AR 시뮬레이션 기반 일상 밀착형 재난 교육 플랫폼 기획</p>
+    </div>
+  </footer>
+
+  <button class="top-btn" id="topBtn" aria-label="맨 위로"><i class="bx bx-up-arrow-alt"></i></button>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
